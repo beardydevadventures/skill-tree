@@ -46,6 +46,9 @@
     "cross-spawn": "7.1.1",
     "form-data": "3.0.5",
     "@babel/traverse": "7.28.5",
-    "proxy-addr": "2.0.8"
+    "proxy-addr": "2.0.8",
+    "jsonpath": {
+      "underscore": "1.13.8"
+    }
   }
 }
