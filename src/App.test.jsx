@@ -11,6 +11,7 @@ test('renders the front-end skill tree and its seven skill nodes', () => {
   for (const skill of ['html', 'css', 'bootstrap', 'javascript', 'jquery', 'command', 'react']) {
     const node = getByTestId('web-' + skill);
     expect(node).toBeVisible();
-    expect(node.querySelector('img')).toHaveAttribute('src', skill + '.png');
+    const iconPath = node.querySelector('img').getAttribute('src');
+    expect(iconPath).toMatch(new RegExp('/' + skill + '\\.png$'));
   }
 });
